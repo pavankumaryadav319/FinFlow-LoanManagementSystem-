@@ -1,0 +1,359 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Program%20Files/JetBrains/IntelliJ%20IDEA%20Community%20Edition%202025.1.2/plugins/maven/lib/maven3/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.finflow:auth-service >----------------------
+[INFO] Building auth-service 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ auth-service ---
+[INFO] Deleting C:\Users\DELL\Desktop\finflow-fixed\finflow-fixed\auth-service\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ auth-service ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ auth-service ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 14 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/CustomUserDetailsService.java:[24,21] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/CustomUserDetailsService.java:[25,21] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/CustomUserDetailsService.java:[26,66] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[25,49] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[29,25] cannot find symbol
+  symbol:   method builder()
+  location: class com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[30,35] cannot find symbol
+  symbol:   method getFirstName()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[31,34] cannot find symbol
+  symbol:   method getLastName()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[32,31] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[33,57] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[34,31] cannot find symbol
+  symbol:   method getPhone()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[35,30] cannot find symbol
+  symbol:   method getRole()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[35,58] cannot find symbol
+  symbol:   method getRole()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[41,77] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[42,63] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[42,77] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[44,36] cannot find symbol
+  symbol:   method builder()
+  location: class com.finflow.authservice.dto.AuthDto.AuthResponse
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[47,29] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[48,28] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[49,32] cannot find symbol
+  symbol:   method getFirstName()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[50,31] cannot find symbol
+  symbol:   method getLastName()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[51,27] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[57,64] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.LoginRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[57,84] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.LoginRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[60,55] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.LoginRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[63,77] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[64,63] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[64,77] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[66,36] cannot find symbol
+  symbol:   method builder()
+  location: class com.finflow.authservice.dto.AuthDto.AuthResponse
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[69,29] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[70,28] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[71,32] cannot find symbol
+  symbol:   method getFirstName()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[72,31] cannot find symbol
+  symbol:   method getLastName()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[73,27] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/JwtUtil.java:[48,13] cannot find symbol
+  symbol:   variable log
+  location: class com.finflow.authservice.security.JwtUtil
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/JwtUtil.java:[50,13] cannot find symbol
+  symbol:   variable log
+  location: class com.finflow.authservice.security.JwtUtil
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/JwtUtil.java:[52,13] cannot find symbol
+  symbol:   variable log
+  location: class com.finflow.authservice.security.JwtUtil
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/JwtUtil.java:[54,13] cannot find symbol
+  symbol:   variable log
+  location: class com.finflow.authservice.security.JwtUtil
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[34,20] cannot find symbol
+  symbol:   method getFirstName()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[34,70] cannot find symbol
+  symbol:   method getFirstName()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[35,20] cannot find symbol
+  symbol:   method getLastName()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[35,68] cannot find symbol
+  symbol:   method getLastName()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[36,20] cannot find symbol
+  symbol:   method getPhone()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[36,62] cannot find symbol
+  symbol:   method getPhone()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[37,20] cannot find symbol
+  symbol:   method getEnabled()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[37,66] cannot find symbol
+  symbol:   method getEnabled()
+  location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[43,36] cannot find symbol
+  symbol:   method builder()
+  location: class com.finflow.authservice.dto.AuthDto.UserResponse
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[44,25] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[45,28] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[46,32] cannot find symbol
+  symbol:   method getFirstName()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[47,31] cannot find symbol
+  symbol:   method getLastName()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[48,28] cannot find symbol
+  symbol:   method getPhone()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[49,27] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[50,30] cannot find symbol
+  symbol:   method isEnabled()
+  location: variable user of type com.finflow.authservice.entity.User
+[INFO] 53 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.731 s
+[INFO] Finished at: 2026-03-30T15:44:49+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project auth-service: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/CustomUserDetailsService.java:[24,21] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/CustomUserDetailsService.java:[25,21] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/CustomUserDetailsService.java:[26,66] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[25,49] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[29,25] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[30,35] cannot find symbol
+[ERROR]   symbol:   method getFirstName()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[31,34] cannot find symbol
+[ERROR]   symbol:   method getLastName()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[32,31] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[33,57] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[34,31] cannot find symbol
+[ERROR]   symbol:   method getPhone()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[35,30] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[35,58] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.SignupRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[41,77] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[42,63] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[42,77] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[44,36] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.finflow.authservice.dto.AuthDto.AuthResponse
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[47,29] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[48,28] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[49,32] cannot find symbol
+[ERROR]   symbol:   method getFirstName()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[50,31] cannot find symbol
+[ERROR]   symbol:   method getLastName()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[51,27] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[57,64] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.LoginRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[57,84] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.LoginRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[60,55] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.LoginRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[63,77] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[64,63] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[64,77] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[66,36] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.finflow.authservice.dto.AuthDto.AuthResponse
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[69,29] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[70,28] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[71,32] cannot find symbol
+[ERROR]   symbol:   method getFirstName()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[72,31] cannot find symbol
+[ERROR]   symbol:   method getLastName()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/AuthService.java:[73,27] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/JwtUtil.java:[48,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.finflow.authservice.security.JwtUtil
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/JwtUtil.java:[50,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.finflow.authservice.security.JwtUtil
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/JwtUtil.java:[52,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.finflow.authservice.security.JwtUtil
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/security/JwtUtil.java:[54,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.finflow.authservice.security.JwtUtil
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[34,20] cannot find symbol
+[ERROR]   symbol:   method getFirstName()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[34,70] cannot find symbol
+[ERROR]   symbol:   method getFirstName()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[35,20] cannot find symbol
+[ERROR]   symbol:   method getLastName()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[35,68] cannot find symbol
+[ERROR]   symbol:   method getLastName()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[36,20] cannot find symbol
+[ERROR]   symbol:   method getPhone()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[36,62] cannot find symbol
+[ERROR]   symbol:   method getPhone()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[37,20] cannot find symbol
+[ERROR]   symbol:   method getEnabled()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[37,66] cannot find symbol
+[ERROR]   symbol:   method getEnabled()
+[ERROR]   location: variable request of type com.finflow.authservice.dto.AuthDto.UpdateUserRequest
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[43,36] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.finflow.authservice.dto.AuthDto.UserResponse
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[44,25] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[45,28] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[46,32] cannot find symbol
+[ERROR]   symbol:   method getFirstName()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[47,31] cannot find symbol
+[ERROR]   symbol:   method getLastName()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[48,28] cannot find symbol
+[ERROR]   symbol:   method getPhone()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[49,27] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] /C:/Users/DELL/Desktop/finflow-fixed/finflow-fixed/auth-service/src/main/java/com/finflow/authservice/service/UserService.java:[50,30] cannot find symbol
+[ERROR]   symbol:   method isEnabled()
+[ERROR]   location: variable user of type com.finflow.authservice.entity.User
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

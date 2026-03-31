@@ -1,0 +1,198 @@
+version: '3.8'
+
+services:
+
+  # ── MySQL Database ──────────────────────────────────────────────────────────
+  mysql:
+    image: mysql:8.0
+    container_name: finflow-mysql
+    ports:
+      - "3306:3306"
+    environment:
+      # FIX: password must match spring.datasource.password in all application.properties
+      MYSQL_ROOT_PASSWORD: 12345
+    volumes:
+      - mysql-data:/var/lib/mysql
+    networks:
+      - finflow-network
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ── RabbitMQ ────────────────────────────────────────────────────────────────
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: finflow-rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+    networks:
+      - finflow-network
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ── Eureka Server ───────────────────────────────────────────────────────────
+  eureka-server:
+    build: ./eureka-server
+    container_name: finflow-eureka
+    ports:
+      - "8761:8761"
+    networks:
+      - finflow-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8761/actuator/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  # ── Auth Service ────────────────────────────────────────────────────────────
+  auth-service:
+    build: ./auth-service
+    container_name: finflow-auth
+    ports:
+      - "8081:8081"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/finflow_auth?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: 12345
+      EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: http://eureka-server:8761/eureka/
+      APP_JWT_SECRET: FinFlowSecretKey2024FinFlowSecretKey2024FinFlowSecretKey2024FinFlow
+      APP_JWT_EXPIRATION: 86400000
+    networks:
+      - finflow-network
+    depends_on:
+      mysql:
+        condition: service_healthy
+      eureka-server:
+        condition: service_healthy
+
+  # ── Application Service ─────────────────────────────────────────────────────
+  application-service:
+    build: ./application-service
+    container_name: finflow-application
+    ports:
+      - "8082:8082"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/finflow_application?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: 12345
+      EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: http://eureka-server:8761/eureka/
+      APP_JWT_SECRET: FinFlowSecretKey2024FinFlowSecretKey2024FinFlowSecretKey2024FinFlow
+    networks:
+      - finflow-network
+    depends_on:
+      mysql:
+        condition: service_healthy
+      eureka-server:
+        condition: service_healthy
+
+  # ── Document Service ────────────────────────────────────────────────────────
+  document-service:
+    build: ./document-service
+    container_name: finflow-document
+    ports:
+      - "8083:8083"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/finflow_documents?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: 12345
+      EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: http://eureka-server:8761/eureka/
+      APP_JWT_SECRET: FinFlowSecretKey2024FinFlowSecretKey2024FinFlowSecretKey2024FinFlow
+      SPRING_RABBITMQ_HOST: rabbitmq
+      SPRING_RABBITMQ_PORT: 5672
+      SPRING_RABBITMQ_USERNAME: guest
+      SPRING_RABBITMQ_PASSWORD: guest
+      APP_UPLOAD_DIR: /app/uploads
+    volumes:
+      - document-uploads:/app/uploads
+    networks:
+      - finflow-network
+    depends_on:
+      mysql:
+        condition: service_healthy
+      eureka-server:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+  # ── Admin Service ───────────────────────────────────────────────────────────
+  admin-service:
+    build: ./admin-service
+    container_name: finflow-admin
+    ports:
+      - "8084:8084"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/finflow_admin?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: 12345
+      EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: http://eureka-server:8761/eureka/
+      APP_JWT_SECRET: FinFlowSecretKey2024FinFlowSecretKey2024FinFlowSecretKey2024FinFlow
+      SPRING_RABBITMQ_HOST: rabbitmq
+      SPRING_RABBITMQ_PORT: 5672
+      SPRING_RABBITMQ_USERNAME: guest
+      SPRING_RABBITMQ_PASSWORD: guest
+      # FIX: Use docker service names with correct ports for WebClient calls
+      APP_SERVICE_APPLICATION_URL: http://application-service:8082
+      APP_SERVICE_DOCUMENT_URL: http://document-service:8083
+      APP_SERVICE_AUTH_URL: http://auth-service:8081
+    networks:
+      - finflow-network
+    depends_on:
+      mysql:
+        condition: service_healthy
+      eureka-server:
+        condition: service_healthy
+      application-service:
+        condition: service_started
+      document-service:
+        condition: service_started
+      rabbitmq:
+        condition: service_healthy
+
+  # ── Gateway Service ─────────────────────────────────────────────────────────
+  gateway-service:
+    build: ./gateway-service
+    container_name: finflow-gateway
+    ports:
+      - "8080:8080"
+    environment:
+      EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: http://eureka-server:8761/eureka/
+      APP_JWT_SECRET: FinFlowSecretKey2024FinFlowSecretKey2024FinFlowSecretKey2024FinFlow
+    networks:
+      - finflow-network
+    depends_on:
+      auth-service:
+        condition: service_started
+      application-service:
+        condition: service_started
+      document-service:
+        condition: service_started
+      admin-service:
+        condition: service_started
+
+  # ── Zipkin ──────────────────────────────────────────────────────────────────
+  zipkin:
+    image: openzipkin/zipkin
+    container_name: finflow-zipkin
+    ports:
+      - "9411:9411"
+    networks:
+      - finflow-network
+
+# ── Volumes ─────────────────────────────────────────────────────────────────
+volumes:
+  mysql-data:
+  document-uploads:
+
+# ── Network ──────────────────────────────────────────────────────────────────
+networks:
+  finflow-network:
+    driver: bridge
